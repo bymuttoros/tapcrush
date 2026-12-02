@@ -1,0 +1,21 @@
+TAP CRUSH v0.6 — APK üretimi
+
+GITHUB (Android Studio gerektirmez):
+1. github.com üzerinde yeni, tercihen Private depo açın.
+2. ZIP içindeki TapCrush klasörünün İÇERİĞİNİ (gizli .github klasörü dahil) depo köküne yükleyin. Windows'ta Git kullanıyorsanız bu klasörde:
+   git init
+   git add .
+   git commit -m "Tap Crush v0.6"
+   git branch -M main
+   git remote add origin https://github.com/KULLANICI/DEPO.git
+   git push -u origin main
+3. Depoda Actions > Android APK > Run workflow (push ile de başlar).
+4. Başarılı çalışmanın Artifacts bölümünden TapCrush-debug dosyasını indirin, ZIP içinden APK'yı çıkarın.
+5. APK'yı telefona aktarın ve yükleyin. Android yalnızca ilgili dosya yöneticisi için izin isterse onaylayın.
+
+Yerel alternatif: JDK 17, Gradle 8.9, Android SDK 35 kurulu iken proje klasöründe gradle :app:assembleDebug çalıştırın.
+APK: app/build/outputs/apk/debug/app-debug.apk
+
+Test listesi: yeni oyun, üç yanlış hamle, devam etme, kayıt ve yeniden açma, günlük ödül, tema satın alma, günlük yarışma, ses kapatma, internet kapalı oyun ve Google test reklamları. Gerçek reklama tıklamayın.
+
+Bu sürümün kaynakları paketlendi; CI çalıştırılmadı. APK henüz yok. Debug imzası Google Play yayını için uygun değildir. GitHub Actions kullanım koşulları ve kota hesabınıza bağlıdır. Önceki sürümlerin test reklam kimlikleri korunmuştur.
